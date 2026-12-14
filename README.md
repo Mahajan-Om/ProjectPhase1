@@ -55,12 +55,4 @@ The workflow simulates a real-world clinical decision support system for prelimi
 
 ---
 
-## 📦 Pre-trained Model
-
-Due to GitHub file size limitations, the trained model file is **not included** in this repository.
-
-📥 **Download the pre-trained model from Google Drive:**  
-https://drive.google.com/file/d/1MGd0qLSdWBY5fMvX9hc3tbfRlCgGtUBG/view?usp=drive_link
-
-After downloading, place the model file in the project root directory:
 
